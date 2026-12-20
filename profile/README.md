@@ -108,6 +108,13 @@ curl -fsSL https://mithraeums.github.io/hake.sh | sh     # hake · the editor
 curl -fsSL https://mithraeums.github.io/hakm.sh | sh     # hakm · the engine
 hakm pull hako-sho                                       # a local model
 
+# Windows, in PowerShell
+irm https://mithraeums.github.io/hako.ps1 | iex          # also hake.ps1, hakm.ps1
+
+# Homebrew, or Nix
+brew install mithraeums/tap/hako mithraeums/tap/hake mithraeums/tap/hakm
+nix profile install github:mithraeums/hako-code github:mithraeums/hako-edit
+
 # hako studio · the agent in a browser, nothing to install
 open https://hako.mithraeum.studio
 
@@ -119,4 +126,8 @@ hako --serve --lan --token
 
 <p align="center">
   <sub><code>mithraeum</code>: an underground chamber for the rites of Mithras. We build small rooms.</sub>
+</p>
+
+<p align="center">
+  <sub><a href="https://github.com/sponsors/mithraeums">sponsor mithraeum</a></sub>
 </p>
