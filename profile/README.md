@@ -36,21 +36,21 @@ repo; the [site](https://mithraeums.github.io/#releases) lists them all.
     <td width="120" align="center"><sub>— I —</sub></td>
     <td>
       <b><a href="https://github.com/mithraeums/hako-edit">hako-edit</a> · <code>hake</code> · modal terminal editor</b><br>
-      <sub>Single-file C99, vim-flavored. Splits, a file explorer, a runner pane for the compile/fix loop, the suite's themes, mouse, UTF-8, and the <code>hako</code> agent in a pane beside your code.</sub>
+      <sub>Single-file C99, with vim's keys, or emacs' or nano's. Splits, a file explorer, a runner pane for the compile/fix loop, the suite's themes, mouse, UTF-8, and the <code>hako</code> agent in a pane beside your code.</sub>
     </td>
   </tr>
   <tr>
     <td align="center"><sub>— II —</sub></td>
     <td>
       <b><a href="https://github.com/mithraeums/hako-code">hako-code</a> · <code>hako</code> · standalone agent</b><br>
-      <sub>A coding agent in one C file. Local hako models by default, or the cloud provider you choose: Anthropic, Copilot, GitHub Models, OpenRouter, Gemini and the OpenAI-compatible rest. Tools behind approval, sessions, <a href="https://agentskills.io">Agent Skills</a>, MCP, self-update. Talk to it while it works, and put several models on one chat. <b>Runs where nothing else installs</b>: one binary, libc and a shell, so it works on a phone under iSh, editing real files.</sub>
+      <sub>A coding agent in one C file. Local hako models by default, or the cloud provider you choose: Claude and ChatGPT sign-in, Copilot, GitHub Models, OpenRouter, Gemini and the OpenAI-compatible rest. Tools behind approval, sessions, <a href="https://agentskills.io">Agent Skills</a>, MCP, self-update. Talk to it while it works, put several models on one chat, and pick the session up from your phone with <code>:remote on</code>. <b>Runs where nothing else installs</b>: one binary, libc and a shell, so it works on a phone under iSh, editing real files.</sub>
     </td>
   </tr>
   <tr>
     <td align="center"><sub>— III —</sub></td>
     <td>
       <b><a href="https://github.com/mithraeums/hako">hako</a> · <code>hakm</code> · native C engine + model family</b><br>
-      <sub>From-scratch inference: own loader, k-quant + int8 kernels, BPE. No llama.cpp, no ollama. Runs the hako models, on <a href="https://huggingface.co/mithraeum">🤗 huggingface.co/mithraeum</a>:<br>
+      <sub>From-scratch inference: own loader, k-quant + int8 kernels, BPE. No llama.cpp, no ollama. Runs Qwen3 and Qwen3.5 weights you convert, and the hako models, on <a href="https://huggingface.co/mithraeum">🤗 huggingface.co/mithraeum</a>:<br>
       <code>hako-sho</code> 3B · <code>hako-koi</code> 7B</sub>
     </td>
   </tr>
